@@ -92,17 +92,13 @@ Authentication, trust centre, and vulnerability disclosure.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://co.addi.com/)
-- [Documentation](https://api-docs-sandbox.addi.com/auth/)
-- [Sign up](https://co.addi.com/)
-- [Support](https://co.addi.com/preguntas-frecuentes)
+- [Documentation](https://help.addi.com/)
 - [Blog](https://medium.com/addi-com)
-- [Terms of service](https://co.addi.com/tyc-links-addi)
-- [Privacy policy](https://co.addi.com/pp)
 - [GitHub](https://github.com/AdelanteFinancialHoldings)
 
 ## API Evangelist rating
 
-**Kin Score 25.8** — emerging · rubric 0.28.1 · scored 2026-11-21
+**Kin Score 25.8** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
@@ -142,6 +138,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Onboarding Descriptor | — |
 | Dns Aid Index | na |
 | Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.0** — Payments
 
